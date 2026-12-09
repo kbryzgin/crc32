@@ -4,6 +4,6 @@
 #include <stdint.h>
 #include <stddef.h>
 
-uint32_t crc32(uint8_t* bytes, size_t length);
+uint32_t crc32(const uint8_t* bytes, size_t length);
 
 #endif
