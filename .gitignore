@@ -1,2 +1,6 @@
 /test_crc32
 *.swp
+/crc32
+tests/empty.bin
+tests/large.bin
+tests/sample.bin
